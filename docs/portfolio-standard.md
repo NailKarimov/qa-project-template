@@ -27,7 +27,7 @@ everything in the next in seconds.
    Right under the badges, an **Open online** table: one row per page published on Pages (the report first, then
    the other reports and the interactive guides), each a direct link.
 2. **One-paragraph summary:** what is tested, on which system, in which language.
-3. **At a glance:** a two-column table:
+3. **At a glance:** a `## At a glance` heading over a two-column table:
 
    | Row                | Content                                                      |
    | ------------------ | ------------------------------------------------------------ |
