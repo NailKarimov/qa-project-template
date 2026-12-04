@@ -1,0 +1,18 @@
+POST https://jsonplaceholder.typicode.com/posts
+
+Request body:
+{
+  "userId": 9,
+  "title": "Conventus cruentus curriculum averto tumultus.",
+  "body": "Velut casus caterva ater comburo contego benigne. Voco virtus autem coaegresco trado. Vulpes theatrum aspicio supra certus cubitum culpa utilis."
+}
+
+Status: 201
+
+Response body:
+{
+  "userId": 9,
+  "title": "Conventus cruentus curriculum averto tumultus.",
+  "body": "Velut casus caterva ater comburo contego benigne. Voco virtus autem coaegresco trado. Vulpes theatrum aspicio supra certus cubitum culpa utilis.",
+  "id": 101
+}
