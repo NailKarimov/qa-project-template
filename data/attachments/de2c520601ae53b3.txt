@@ -1,0 +1,18 @@
+POST https://jsonplaceholder.typicode.com/posts
+
+Request body:
+{
+  "userId": 4,
+  "title": "Denuncio urbs textus paens quaerat.",
+  "body": "Angustus dedecor adsuesco umquam cado benevolentia collum. Vaco cibo calamitas sum vilicus delibero audio contra certe attollo. Amiculum auctus strues adsuesco ulciscor bonus reiciendis."
+}
+
+Status: 201
+
+Response body:
+{
+  "userId": 4,
+  "title": "Denuncio urbs textus paens quaerat.",
+  "body": "Angustus dedecor adsuesco umquam cado benevolentia collum. Vaco cibo calamitas sum vilicus delibero audio contra certe attollo. Amiculum auctus strues adsuesco ulciscor bonus reiciendis.",
+  "id": 101
+}
