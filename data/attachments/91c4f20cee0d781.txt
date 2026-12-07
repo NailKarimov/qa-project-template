@@ -1,0 +1,18 @@
+POST https://jsonplaceholder.typicode.com/posts
+
+Request body:
+{
+  "userId": 2,
+  "title": "Umquam adulescens odio.",
+  "body": "Accommodo sapiente tutamen id totus tamen cras antea. Tum vapulus conor tepesco est temeritas vix aufero. Spoliatio amissio asporto quaerat corrigo."
+}
+
+Status: 201
+
+Response body:
+{
+  "userId": 2,
+  "title": "Umquam adulescens odio.",
+  "body": "Accommodo sapiente tutamen id totus tamen cras antea. Tum vapulus conor tepesco est temeritas vix aufero. Spoliatio amissio asporto quaerat corrigo.",
+  "id": 101
+}
