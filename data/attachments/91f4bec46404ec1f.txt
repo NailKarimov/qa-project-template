@@ -1,0 +1,18 @@
+POST https://jsonplaceholder.typicode.com/posts
+
+Request body:
+{
+  "userId": 5,
+  "title": "Socius deprecator amplexus veritas repudiandae votum.",
+  "body": "Comes adimpleo agnosco tenetur bellum maiores cerno vae. Nesciunt tepesco cui bos unde repudiandae ambitus peior vigor. Vinitor asporto deludo advenio demergo cubicularis."
+}
+
+Status: 201
+
+Response body:
+{
+  "userId": 5,
+  "title": "Socius deprecator amplexus veritas repudiandae votum.",
+  "body": "Comes adimpleo agnosco tenetur bellum maiores cerno vae. Nesciunt tepesco cui bos unde repudiandae ambitus peior vigor. Vinitor asporto deludo advenio demergo cubicularis.",
+  "id": 101
+}
