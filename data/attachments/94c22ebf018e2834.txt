@@ -1,0 +1,18 @@
+POST https://jsonplaceholder.typicode.com/posts
+
+Request body:
+{
+  "userId": 5,
+  "title": "Callide crustulum enim laboriosam texo.",
+  "body": "Deinde quibusdam quaerat conculco turba illum adicio. Soluta animus nesciunt vae talio. Tricesimus deficio colo."
+}
+
+Status: 201
+
+Response body:
+{
+  "userId": 5,
+  "title": "Callide crustulum enim laboriosam texo.",
+  "body": "Deinde quibusdam quaerat conculco turba illum adicio. Soluta animus nesciunt vae talio. Tricesimus deficio colo.",
+  "id": 101
+}
