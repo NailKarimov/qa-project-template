@@ -1,0 +1,18 @@
+POST https://jsonplaceholder.typicode.com/posts
+
+Request body:
+{
+  "userId": 10,
+  "title": "Venia succedo cras vergo comis.",
+  "body": "Tutis vereor abutor dicta vado confero socius curto. Vis somnus templum virgo consuasor neque libero addo via terra. Adaugeo administratio expedita curiositas."
+}
+
+Status: 201
+
+Response body:
+{
+  "userId": 10,
+  "title": "Venia succedo cras vergo comis.",
+  "body": "Tutis vereor abutor dicta vado confero socius curto. Vis somnus templum virgo consuasor neque libero addo via terra. Adaugeo administratio expedita curiositas.",
+  "id": 101
+}
