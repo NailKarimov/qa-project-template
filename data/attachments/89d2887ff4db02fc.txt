@@ -1,0 +1,18 @@
+POST https://jsonplaceholder.typicode.com/posts
+
+Request body:
+{
+  "userId": 3,
+  "title": "Vado autus subseco vallum.",
+  "body": "Adfectus velit summopere aedificium animus censura talis certus versus decens. Vulnus dapifer adopto temperantia denique sum argentum cunae cognatus atrocitas. Demens eaque dolorum molestiae defero argentum."
+}
+
+Status: 201
+
+Response body:
+{
+  "userId": 3,
+  "title": "Vado autus subseco vallum.",
+  "body": "Adfectus velit summopere aedificium animus censura talis certus versus decens. Vulnus dapifer adopto temperantia denique sum argentum cunae cognatus atrocitas. Demens eaque dolorum molestiae defero argentum.",
+  "id": 101
+}
