@@ -1,0 +1,18 @@
+POST https://jsonplaceholder.typicode.com/posts
+
+Request body:
+{
+  "userId": 4,
+  "title": "Illum claudeo illum.",
+  "body": "Derideo denuo campana cometes atrox uberrime vulpes occaecati vita. Adamo ver admitto sperno cubo acidus timor adeo amor. Voveo thymum vociferor quibusdam adflicto crastinus tutamen abduco quam."
+}
+
+Status: 201
+
+Response body:
+{
+  "userId": 4,
+  "title": "Illum claudeo illum.",
+  "body": "Derideo denuo campana cometes atrox uberrime vulpes occaecati vita. Adamo ver admitto sperno cubo acidus timor adeo amor. Voveo thymum vociferor quibusdam adflicto crastinus tutamen abduco quam.",
+  "id": 101
+}
