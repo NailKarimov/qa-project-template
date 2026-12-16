@@ -1,0 +1,18 @@
+POST https://jsonplaceholder.typicode.com/posts
+
+Request body:
+{
+  "userId": 2,
+  "title": "Cur velociter venustas decor ullam avarus denuncio repellendus.",
+  "body": "Decumbo varietas cena velit curatio tollo. Tutamen bos clibanus sponte assentator venio. Cognatus conduco deorsum tutamen tam."
+}
+
+Status: 201
+
+Response body:
+{
+  "userId": 2,
+  "title": "Cur velociter venustas decor ullam avarus denuncio repellendus.",
+  "body": "Decumbo varietas cena velit curatio tollo. Tutamen bos clibanus sponte assentator venio. Cognatus conduco deorsum tutamen tam.",
+  "id": 101
+}
