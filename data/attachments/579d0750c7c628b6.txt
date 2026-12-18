@@ -1,0 +1,18 @@
+POST https://jsonplaceholder.typicode.com/posts
+
+Request body:
+{
+  "userId": 1,
+  "title": "Via currus saepe ulterius viscus sollicito.",
+  "body": "Nulla viduo rerum defetiscor celer totam. Alveus ver conscendo tondeo inventore vomer amor advoco angustus. Assentator crudelis in barba uxor."
+}
+
+Status: 201
+
+Response body:
+{
+  "userId": 1,
+  "title": "Via currus saepe ulterius viscus sollicito.",
+  "body": "Nulla viduo rerum defetiscor celer totam. Alveus ver conscendo tondeo inventore vomer amor advoco angustus. Assentator crudelis in barba uxor.",
+  "id": 101
+}
