@@ -1,0 +1,18 @@
+POST https://jsonplaceholder.typicode.com/posts
+
+Request body:
+{
+  "userId": 3,
+  "title": "Sustineo decor paens.",
+  "body": "Concedo celo aiunt testimonium adimpleo aliquid et considero desipio. Ab acsi cohors concedo enim creta administratio. Crapula creber vesper conitor caelestis desparatus aestas."
+}
+
+Status: 201
+
+Response body:
+{
+  "userId": 3,
+  "title": "Sustineo decor paens.",
+  "body": "Concedo celo aiunt testimonium adimpleo aliquid et considero desipio. Ab acsi cohors concedo enim creta administratio. Crapula creber vesper conitor caelestis desparatus aestas.",
+  "id": 101
+}
