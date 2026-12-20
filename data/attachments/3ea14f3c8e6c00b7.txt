@@ -1,0 +1,18 @@
+POST https://jsonplaceholder.typicode.com/posts
+
+Request body:
+{
+  "userId": 10,
+  "title": "Cattus consectetur degusto coerceo.",
+  "body": "Centum tamdiu colligo amplitudo tribuo sordeo theatrum. Sui undique aestivus tertius tristis defungo damno. Hic degero quae caries curiositas."
+}
+
+Status: 201
+
+Response body:
+{
+  "userId": 10,
+  "title": "Cattus consectetur degusto coerceo.",
+  "body": "Centum tamdiu colligo amplitudo tribuo sordeo theatrum. Sui undique aestivus tertius tristis defungo damno. Hic degero quae caries curiositas.",
+  "id": 101
+}
