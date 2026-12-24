@@ -1,0 +1,18 @@
+POST https://jsonplaceholder.typicode.com/posts
+
+Request body:
+{
+  "userId": 10,
+  "title": "Unus aqua dolore doloribus aliqua.",
+  "body": "Vinculum cultura inflammatio. Inflammatio urbanus illum quis caterva tactus aveho. Constans calco ventosus nemo."
+}
+
+Status: 201
+
+Response body:
+{
+  "userId": 10,
+  "title": "Unus aqua dolore doloribus aliqua.",
+  "body": "Vinculum cultura inflammatio. Inflammatio urbanus illum quis caterva tactus aveho. Constans calco ventosus nemo.",
+  "id": 101
+}
