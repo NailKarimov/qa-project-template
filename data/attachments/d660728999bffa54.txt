@@ -1,0 +1,18 @@
+POST https://jsonplaceholder.typicode.com/posts
+
+Request body:
+{
+  "userId": 2,
+  "title": "Suppellex animadverto triduana tabesco.",
+  "body": "Utilis arca aequus cura distinctio attollo. Somniculosus accusator cum copia totus venia cupio. Rem creator tracto alioqui harum victus spes viscus stultus tero."
+}
+
+Status: 201
+
+Response body:
+{
+  "userId": 2,
+  "title": "Suppellex animadverto triduana tabesco.",
+  "body": "Utilis arca aequus cura distinctio attollo. Somniculosus accusator cum copia totus venia cupio. Rem creator tracto alioqui harum victus spes viscus stultus tero.",
+  "id": 101
+}
