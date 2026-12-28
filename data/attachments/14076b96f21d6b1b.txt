@@ -1,0 +1,18 @@
+POST https://jsonplaceholder.typicode.com/posts
+
+Request body:
+{
+  "userId": 10,
+  "title": "Stipes patior thymum.",
+  "body": "Ex culpa desparatus tamquam sollers conservo adiuvo tenax claustrum. Cerno paulatim xiphias statim capto cruciamentum. Valeo tenax absque dolores sint bellum comedo caute corrigo vulpes."
+}
+
+Status: 201
+
+Response body:
+{
+  "userId": 10,
+  "title": "Stipes patior thymum.",
+  "body": "Ex culpa desparatus tamquam sollers conservo adiuvo tenax claustrum. Cerno paulatim xiphias statim capto cruciamentum. Valeo tenax absque dolores sint bellum comedo caute corrigo vulpes.",
+  "id": 101
+}
