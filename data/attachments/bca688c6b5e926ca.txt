@@ -1,0 +1,18 @@
+POST https://jsonplaceholder.typicode.com/posts
+
+Request body:
+{
+  "userId": 9,
+  "title": "Asporto curiositas demens arbor degenero tergum utor.",
+  "body": "Venia coerceo ciminatio vir spoliatio corrupti clementia conservo. Aequitas combibo communis cultellus tepesco. Vulariter sumptus deripio volaticus ocer basium templum depromo harum."
+}
+
+Status: 201
+
+Response body:
+{
+  "userId": 9,
+  "title": "Asporto curiositas demens arbor degenero tergum utor.",
+  "body": "Venia coerceo ciminatio vir spoliatio corrupti clementia conservo. Aequitas combibo communis cultellus tepesco. Vulariter sumptus deripio volaticus ocer basium templum depromo harum.",
+  "id": 101
+}
