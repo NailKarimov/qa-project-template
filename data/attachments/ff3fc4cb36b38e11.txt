@@ -1,0 +1,18 @@
+POST https://jsonplaceholder.typicode.com/posts
+
+Request body:
+{
+  "userId": 6,
+  "title": "Averto avarus amissio claudeo derideo certe aptus.",
+  "body": "Pariatur casus tempus summa a vaco capto culpa tribuo tamquam. Succedo acsi arx excepturi. Usitas solum crepusculum temptatio summa acsi pauci."
+}
+
+Status: 201
+
+Response body:
+{
+  "userId": 6,
+  "title": "Averto avarus amissio claudeo derideo certe aptus.",
+  "body": "Pariatur casus tempus summa a vaco capto culpa tribuo tamquam. Succedo acsi arx excepturi. Usitas solum crepusculum temptatio summa acsi pauci.",
+  "id": 101
+}
